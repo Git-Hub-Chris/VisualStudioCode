@@ -33,7 +33,7 @@
   "devDependencies": {
     "@types/minimatch": "^6.0.0",
     "@types/node": "26.x",
-    "@types/which": "^3.0.4"
+    "@types/which": "^3.0.5"
   },
   "main": "./out/npmMain",
   "browser": "./dist/browser/npmBrowserMain",
