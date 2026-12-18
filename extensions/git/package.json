@@ -3580,7 +3580,7 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "26.x",
     "@types/picomatch": "4.0.3",
-    "@types/which": "3.0.4"
+    "@types/which": "3.0.5"
   },
   "repository": {
     "type": "git",
